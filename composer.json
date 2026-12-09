@@ -24,6 +24,9 @@
     "laravel": {
       "providers": [
         "Agenciafmd\\Instagram\\Providers\\InstagramServiceProvider"
+      ],
+      "filament-admix-plugins": [
+          "Agenciafmd\\Instagram\\InstagramPlugin"
       ]
     }
   }

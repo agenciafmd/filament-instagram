@@ -37,17 +37,7 @@ php artisan instagram-feed:profile YourProfile
 
 ## Ativando no painel
 
-Adicione o plugin na config do admix `config/filament-admix.php`:
-
-```php
-use Agenciafmd\Instagram\InstagramPlugin;
-
-return [
-    'plugins' => [
-        InstagramPlugin::class,
-    ],
-];
-```
+O pacote inclui o plugin `InstagramPlugin`. Ele é registrado no painel automaticamente ao instalar o pacote, pelo `extra.laravel.filament-admix-plugins` do `composer.json`, então não é preciso adicioná-lo em `config/filament-admix.php`.
 
 O plugin não cria item de menu: ele registra o widget **Instagram** no dashboard, com o botão **Renovar token do Instagram**. O botão abre a rota `/instagram`, que redireciona para a autorização do primeiro perfil cadastrado. Após o login no Instagram, o callback volta para `/instagram-auth-success` (ou `/instagram-auth-failure` em caso de erro).
 
